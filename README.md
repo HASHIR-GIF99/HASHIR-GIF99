@@ -16,10 +16,10 @@ I'm studying cyber security and building hands-on skills in network security, Li
 
 ## 👨‍💻 About Me
 
-- 🎓 Studying **YOUR DEGREE** at **YOUR UNIVERSITY**
-- 🔭 Currently working on: **YOUR CURRENT PROJECT**
+- 🎓 Studying **BS-CYBER SECURITY** at **Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology**
+- 🔭 Currently working on: **Aegis AI (Our FYP)**
 - 🌱 Currently learning: network security, web application security and scripting
-- 🎯 Goal: become a **SOC Analyst / Penetration Tester**
+- 🎯 Goal: become a **SOC Analyst / Grc Analyst**
 - 🤝 Open to collaborating on security tools and CTF challenges
 
 ---
@@ -58,8 +58,8 @@ I'm studying cyber security and building hands-on skills in network security, Li
 
 ## 🏆 Practice & Certifications
 
-- 🚩 TryHackMe: [My Profile](https://tryhackme.com/p/YOUR_USERNAME)
-- 📦 Hack The Box: [My Profile](YOUR_HTB_PROFILE_LINK)
+- 🚩 TryHackMe: [My Profile](https://tryhackme.com/p/hashirktareen?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=d9ab35cfb024&utm_source=copy&share_date=2026-12-01&sharerId=653aacfa90fae59ac9ab3226)
+- 📦 Hack The Box: [https://profile.hackthebox.com/profile/019d8f96-e24e-7268-be36-a26f45d0f089?utm_medium=copy_url)
 - 📜 Certifications: **ADD COMPLETED OR IN-PROGRESS CERTIFICATIONS**
 
 ---
