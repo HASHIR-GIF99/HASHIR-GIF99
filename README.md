@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:00c853&height=220&section=header&text=YOUR%20NAME&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20Student&descAlignY=60" width="100%" alt="Header banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:00c853&height=220&section=header&text=Muhammad%20Hashir%20Khan&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20Student&descAlignY=60" width="100%" alt="Muhammad Hashir Khan - Cyber Security Student"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00C853&center=true&vCenter=true&width=600&lines=%24+whoami;Cyber+Security+Student;Learning+Ethical+Hacking;Exploring+Network+Security;Always+Learning..." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00C853&center=true&vCenter=true&width=600&lines=%24+whoami;Muhammad+Hashir+Khan;Cyber+Security+Student;Learning+Ethical+Hacking;Exploring+Network+Security;Always+Learning..." alt="Typing animation"/>
 
 </div>
 
 ---
 
-## Hi there 👋
+## Hi there 👋, I'm Muhammad Hashir Khan
 
 I'm studying cyber security and building hands-on skills in network security, Linux and ethical hacking. I use this profile to document what I learn and the projects I build.
 
@@ -19,7 +19,7 @@ I'm studying cyber security and building hands-on skills in network security, Li
 - 🎓 Studying **BS-CYBER SECURITY** at **Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology**
 - 🔭 Currently working on: **Aegis AI (Our FYP)**
 - 🌱 Currently learning: network security, web application security and scripting
-- 🎯 Goal: become a **SOC Analyst / Grc Analyst**
+- 🎯 Goal: become a **SOC Analyst / GRC Analyst**
 - 🤝 Open to collaborating on security tools and CTF challenges
 
 ---
@@ -59,7 +59,7 @@ I'm studying cyber security and building hands-on skills in network security, Li
 ## 🏆 Practice & Certifications
 
 - 🚩 TryHackMe: [My Profile](https://tryhackme.com/p/hashirktareen?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=d9ab35cfb024&utm_source=copy&share_date=2026-12-01&sharerId=653aacfa90fae59ac9ab3226)
-- 📦 Hack The Box: [https://profile.hackthebox.com/profile/019d8f96-e24e-7268-be36-a26f45d0f089?utm_medium=copy_url)
+- 📦 Hack The Box: [My Profile](https://profile.hackthebox.com/profile/019d8f96-e24e-7268-be36-a26f45d0f089?utm_medium=copy_url)
 - 📜 Certifications: **ADD COMPLETED OR IN-PROGRESS CERTIFICATIONS**
 
 ---
